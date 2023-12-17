@@ -9,5 +9,5 @@ This contains software fullfilling functions:
 -  C on Arduino NANO or ESP32
 - Listens to Nodes and Serial port for User-Requests or Node -Reports.
 
-###Note:
+### Note:
 TODO: Planned future Use of ESP32 may  combine these two functions, and include wired-nodes, making a single mutli-use Irrigation Server.
