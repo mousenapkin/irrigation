@@ -16,3 +16,4 @@ Started in 2020, need to water trees and plants on my block. I should probably h
 * as independant as possible ( will run 'stand-alone' if neccessary)
 * able to detect and respond to Faults. 
 So the "network of dumb nodes controlled by a single brain" is less ideal.
+![Project Screenshot](irrigationControl.png)
